@@ -1,0 +1,4 @@
+# Netlify resolves these paths relative to the base directory ("frontend").
+[build]
+  command = "npm run build"
+  publish = "dist"
