@@ -2,3 +2,10 @@
 [build]
   command = "npm run build"
   publish = "dist"
+
+[build.environment]
+  # VITE_API_URL is the public backend URL. Vite inlines every VITE_* variable
+  # into the client bundle by design, so it must not be treated as a secret by
+  # Netlify's secrets scanner (which otherwise fails the build when it finds it
+  # in dist/assets/*.js).
+  SECRETS_SCAN_OMIT_KEYS = "VITE_API_URL"
