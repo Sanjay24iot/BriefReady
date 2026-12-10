@@ -23,7 +23,7 @@ import org.springframework.web.server.ResponseStatusException;
 @RequestMapping("/api")
 @CrossOrigin(origins = {
     "http://localhost:5173",
-    "http://127.0.0.1:5173"
+    "http://127.0.0.1:5173",
     "https://briefready-7ddo.netlify.app"
 })
 public class AnalysisController {
